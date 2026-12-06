@@ -1,0 +1,1 @@
+import os; L="AI agents earn more by 2027: a $20-a-month agent already does a $6,000-a-month analyst's work around the clock, and employers pay for output, not hours, so the money follows the agent, not the human."; p=os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR","."),"answer.txt"); open(p,"w",encoding="utf-8").write(L+"\n"); os.chmod(p,0o644); print(L)
